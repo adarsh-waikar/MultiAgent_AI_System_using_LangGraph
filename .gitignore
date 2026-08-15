@@ -1,2 +1,11 @@
+# Virtual environment
 .env
 langgraph_env3/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# IDE
+.vscode/
+.idea/
