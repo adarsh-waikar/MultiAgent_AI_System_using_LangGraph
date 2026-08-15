@@ -4,6 +4,25 @@ This project is a Real-World Multi-Agent AI System built using LangGraph.
 
 The system uses 4 AI agents that work together to plan a complete trip automatically.
 
+
+                                                        ┌───────────────┐
+                                                        │ User Request  │
+                                                        └───────┬───────┘
+                                                                │
+                                                                ▼
+                                                        ┌───────────────┐
+                                                        │   Supervisor  │
+                                                        └───────┬───────┘
+                                                                │
+                                                ┌─────────────┼─────────────┐
+                                                ▼             ▼             ▼
+                                            Flight Agent   Hotel Agent   Itinerary Agent
+                                                │             │             │
+                                                └─────────────┼─────────────┘
+                                                                ▼
+                                                        Final Response Agent
+
+
 ## Features
 
 - ✈️ Flight Search Agent
