@@ -14,11 +14,10 @@ The system uses 4 AI agents that work together to plan a complete trip automatic
                                                         │   Supervisor  │
                                                         └───────┬───────┘
                                                                 │
-                                                ┌─────────────┼─────────────┐
-                                                ▼             ▼             ▼
-                                            Flight Agent   Hotel Agent   Itinerary Agent
-                                                │             │             │
-                                                └─────────────┼─────────────┘
+                                                  ┌─────────────┼─────────────┐
+                                                  ▼             ▼             ▼
+                                              Flight Agent   Hotel Agent   Itinerary Agent
+                                                  └─────────────┼─────────────┘
                                                                 ▼
                                                         Final Response Agent
 
@@ -168,3 +167,13 @@ Plan a complete 7 days Japan trip including flights, hotels and sightseeing unde
 3. Itinerary Agent creates travel plan
 4. Final Agent combines everything together
 5. PostgreSQL stores conversation memory
+
+---
+
+#### Sample Images
+
+![alt text](image.png)
+
+![alt text](image-1.png)
+
+![alt text](image-2.png)
